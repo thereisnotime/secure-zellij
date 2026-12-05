@@ -22,7 +22,7 @@ jobs:
         run: shellcheck -x traefik/entrypoint.sh tests/lib.sh tests/sso-e2e.sh tests/unban-e2e.sh tests/fail2ban-filter.sh tests/ban-e2e.sh tests/bench.sh
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.1
         with:
           version: "0.13.9"
 
