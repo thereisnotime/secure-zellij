@@ -3,7 +3,7 @@ name = "zellij-alerter"
 version = "0.1.0"
 requires-python = ">=3.15"
 dependencies = [
-    "fastapi[standard]>=0.165",
+    "fastapi[standard]>=0.166.0",
     "requests>=2.34.2",
 ]
 
